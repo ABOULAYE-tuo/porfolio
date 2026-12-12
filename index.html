@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio professionnel — Réseaux informatiques, systèmes et cybersécurité.">
+<title>Portfolio | Informaticien Réseaux & Systèmes</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--text:#edf3ff;--muted:#aab8ce;--blue:#58a6ff;--cyan:#59d4d0;--line:#263650}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.4px}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+.hero{padding:78px 0 58px;display:grid;grid-template-columns:1.5fr .8fr;gap:38px;align-items:center}
+.kicker{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:14px 0 18px}
+.lead{font-size:19px;color:var(--muted);max-width:680px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 18px;border-radius:9px;background:var(--blue);color:#07111f;font-weight:700}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.profile{background:linear-gradient(145deg,#172943,#102033);border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center}
+.avatar{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;background:#203b5c;display:grid;place-items:center;font-size:38px;font-weight:800;color:var(--cyan);border:2px solid #3a648f}
+.profile p{color:var(--muted);margin:6px 0}
+section{padding:38px 0}h2{font-size:28px;margin:0 0 18px}.sub{color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;color:var(--cyan)}.card p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.tag{font-size:13px;padding:6px 10px;border:1px solid #34506f;border-radius:30px;color:#dceaff;background:#14253b}
+.project{border-left:3px solid var(--blue)}
+.project small{color:#f3c879;font-weight:700}
+ul{color:var(--muted);padding-left:20px}.contact{display:flex;gap:12px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;margin-top:30px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.grid{grid-template-columns:1fr}.nav{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">PORTFOLIO <span style="color:var(--cyan)">/ RÉSEAUX & SYSTÈMES</span></div>
+  <nav class="navlinks"><a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="kicker">Profil informatique</div>
+      <h1>Informaticien<br>Réseaux & Systèmes</h1>
+      <p class="lead">Diplômé d’une licence en réseaux informatiques et sécurité des systèmes à l’Université Virtuelle de Côte d’Ivoire. Motivé par l’administration des systèmes, la sécurité des réseaux et l’apprentissage pratique de la cybersécurité.</p>
+      <div class="actions"><a class="btn" href="#contact">Me contacter</a><a class="btn alt" href="#projets">Voir mes domaines de projet</a></div>
+    </div>
+    <aside class="profile">
+      <div class="avatar">AT</div>
+      <h2 style="font-size:22px;margin:0">Aboulaye Tuo Dofere</h2>
+      <p>Licence • 2023–2026</p>
+      <p>Université Virtuelle de Côte d’Ivoire</p>
+      <div class="tags" style="justify-content:center"><span class="tag">Réseaux</span><span class="tag">Systèmes</span><span class="tag">Cybersécurité</span></div>
+    </aside>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos de moi</h2>
+    <p class="sub">J’ai étudié à l’Université Virtuelle de Côte d’Ivoire de 2023 à 2026 et obtenu une licence orientée réseaux informatiques et sécurité des systèmes. Je souhaite renforcer mes compétences sur le terrain à travers un stage de perfectionnement ou une première expérience professionnelle dans les réseaux, les systèmes et la cybersécurité.</p>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences et outils</h2>
+    <div class="grid">
+      <article class="card"><h3>Réseaux informatiques</h3><p>Notions de configuration et de dépannage réseau, adressage IP, topologies et analyse du trafic.</p><div class="tags"><span class="tag">Cisco Packet Tracer</span><span class="tag">Wireshark</span></div></article>
+      <article class="card"><h3>Systèmes</h3><p>Environnements Linux et Windows, virtualisation et prise en main de l’administration système.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Windows Server</span><span class="tag">VirtualBox</span></div></article>
+      <article class="card"><h3>Cybersécurité</h3><p>Intérêt pour la détection des menaces, l’identification des vulnérabilités et la protection des systèmes.</p><div class="tags"><span class="tag">Kali Linux</span><span class="tag">Wireshark</span><span class="tag">Fondamentaux sécurité</span></div></article>
+      <article class="card"><h3>Programmation et automatisation</h3><p>Connaissances en Python et intérêt pour les scripts, l’automatisation et les outils informatiques.</p><div class="tags"><span class="tag">Python</span><span class="tag">Raspberry Pi — intérêt</span></div></article>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets et axes de pratique</h2>
+    <p class="sub">Les éléments ci-dessous sont présentés comme des axes de pratique et de développement. Remplacez-les ou complétez-les par vos réalisations vérifiables, captures d’écran, rapports et dépôts GitHub.</p>
+    <div class="grid">
+      <article class="card project"><small>AXE DE PROJET</small><h3>Conception et simulation d’un réseau</h3><p>Étudier une architecture réseau, organiser les équipements, définir l’adressage IP et tester la connectivité avec Cisco Packet Tracer.</p></article>
+      <article class="card project"><small>AXE DE PRATIQUE</small><h3>Analyse du trafic réseau</h3><p>Utiliser Wireshark dans un environnement autorisé pour observer les échanges réseau et comprendre les protocoles.</p></article>
+      <article class="card project"><small>IDÉE DE PROJET</small><h3>Surveillance intelligente basée sur l’IoT</h3><p>Étudier une solution de surveillance connectée intégrant des équipements IoT et des mesures de sécurisation du réseau.</p></article>
+      <article class="card project"><small>AXE D’APPRENTISSAGE</small><h3>Scripts Python</h3><p>Développer des scripts simples pour automatiser des tâches et faciliter certaines vérifications réseau.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Objectif professionnel</h2>
+    <div class="card"><p>Je recherche une opportunité de stage de perfectionnement ou un poste junior afin de mettre en pratique mes acquis, apprendre auprès de professionnels et contribuer à la gestion, à la maintenance et à la sécurisation des infrastructures informatiques.</p></div>
+  </section>
+
+  <section id="contact">
+    <h2>Me contacter</h2>
+    <p class="sub">Disponible pour échanger au sujet d’un stage, d’une opportunité junior ou d’une collaboration technique.</p>
+    <div class="card">
+      <div class="contact">
+        <a href="tel:+2250564602831">Téléphone : 0564602831</a>
+        <a href="tel:+2250703649202">Téléphone : 0703649202</a>
+        <a href="mailto:dofereaboulaye@gmail.com">dofereaboulaye@gmail.com</a>
+      </div>
+      <p style="margin-top:16px;color:var(--muted)">GitHub : ajoutez ici votre lien de profil lorsque votre compte et vos dépôts seront prêts.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 — Portfolio professionnel d’Aboulaye Tuo Dofere. Contenu à mettre à jour avec vos projets et preuves de réalisation.</div></footer>
+</body>
+</html>
